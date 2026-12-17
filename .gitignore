@@ -1,0 +1,20 @@
+# Secrets and local environments
+.env
+.env.*
+.venv/
+venv/
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Exclude all notebooks except the published project
+*.ipynb
+!/notebooks/final_project_geissinger.ipynb
+
+# Local IDE and generated files
+.idea/
+.vscode/
+output/
+data/processed/
